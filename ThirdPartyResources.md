@@ -1,4 +1,5 @@
-This is a list of things people have made for working with acmetool. Feel free to amend this list.
+This is a list of things people have made for working with acmetool. Feel free to amend this list. The author cannot vouch for the safety of anything listed here.
+
 ## Tutorials
 
 - [Using acmetool to secure GitLab](https://tehscorpion.github.io/2016/04/06/using-acmetool-to-secure-gitlab/)
