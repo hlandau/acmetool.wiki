@@ -11,6 +11,7 @@ install and remove DNS challenge values. The following hook scripts are
 available:
 
 - [dns.hook](https://github.com/hlandau/acme/blob/master/_doc/dns.hook) (official, maintained here) — a hook script using    nsupdate (DNS UPDATE)
+- [dns.hook for Knot](https://github.com/hlandau/acme/issues/161) — third party modification of dns.hook to support the Knot DNS server
 - [Cloudflare hook](https://github.com/yinguanhao/acme-dns-hook-cloudflare) (unofficial, Python 3) — third party hook by     yinguanhao
 - [OVH DNS hook](https://github.com/hlandau/acme/blob/master/_doc/ovh.hook) — third party hook contributed by asquelt
 - [acmetool_multidns_hooks](https://github.com/md2k/acmetool_multidns_hooks) — advanced third party DNS hooks for CloudFlare and Amazon Route53
