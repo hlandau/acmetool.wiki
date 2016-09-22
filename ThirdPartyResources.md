@@ -26,6 +26,6 @@ third-party utilities to rig this into place. [One such user-contributed script
 can be found
 here.](https://github.com/hlandau/acme/issues/3#issuecomment-234723530).
 
-## System Integration
+## Systemd Integration
 
 - [gist by Thermi](https://gist.github.com/Thermi/05f2a2903dee6c37bbbb31405ee082d2) demonstrating how systemd's service and timer files can be used to integrate acmetool into a system. The files are highly system-specific, but could be easily adapted.
