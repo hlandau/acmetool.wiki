@@ -18,6 +18,10 @@ available:
 
 You can [implement your own hook](https://github.com/hlandau/acme/blob/master/_doc/SCHEMA.md#challenge-dns-start-challenge-  dns-stop).
 
+## TLS-SNI hook scripts
+
+- [tls-hook.sh](https://gist.github.com/hdonnay/1b1930dd91c42935a44c18781c38455f) -- A hook script using nginx.
+
 ## Certificate Transparency hooks
 
 acmetool does not currently support retrieving Certificate Transparency Signed
