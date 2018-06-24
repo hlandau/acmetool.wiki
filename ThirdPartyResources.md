@@ -16,7 +16,7 @@ available:
 - [OVH DNS hook](https://github.com/hlandau/acme/blob/master/_doc/ovh.hook) — third party hook contributed by asquelt
 - [acmetool_multidns_hooks](https://github.com/md2k/acmetool_multidns_hooks) — advanced third party DNS hooks for CloudFlare and Amazon Route53
 
-You can [implement your own hook](https://github.com/hlandau/acme/blob/master/_doc/SCHEMA.md#challenge-dns-start-challenge-  dns-stop).
+You can [implement your own hook](https://github.com/hlandau/acme/blob/master/_doc/SCHEMA.md#challenge-dns-start-challenge-dns-stop).
 
 ## TLS-SNI hook scripts
 
